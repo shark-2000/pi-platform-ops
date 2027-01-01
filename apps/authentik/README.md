@@ -17,4 +17,4 @@ Private tunnel from Mac (using existing `pi` shell shortcut): `pi -L 19000:127.0
 
 Initial setup: http://localhost:19000/if/flow/initial-setup/
 
-Only after restoring backup and verifying an administrator login: Cloudflare tunnel route auth.aquavault.ai -> http://authentik-server.authentik.svc.cluster.local:9000, then create Authentik OIDC provider for Cloudflare Access, keep independent Access recovery method. Do NOT protect auth.aquavault.ai with a self-referential Authentik Access policy.
+Only after restoring backup and verifying an administrator login: Cloudflare tunnel route auth.katyayansharma.in -> http://authentik-server.authentik.svc.cluster.local:9000, then create Authentik OIDC provider for Cloudflare Access, keep independent Access recovery method. Do NOT protect auth.katyayansharma.in with a self-referential Authentik Access policy.

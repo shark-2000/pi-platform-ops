@@ -60,13 +60,13 @@ spec:
             - name: REDIS_HOST
               value: nextcloud-redis
             - name: NEXTCLOUD_TRUSTED_DOMAINS
-              value: "drive.aquavault.ai localhost"
+              value: "drive.katyayansharma.in drive.aquavault.ai localhost"
             - name: OVERWRITEHOST
-              value: drive.aquavault.ai
+              value: drive.katyayansharma.in
             - name: OVERWRITEPROTOCOL
               value: https
             - name: OVERWRITECLIURL
-              value: https://drive.aquavault.ai
+              value: https://drive.katyayansharma.in
           readinessProbe:
             tcpSocket:
               port: http
